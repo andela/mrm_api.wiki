@@ -2,7 +2,7 @@ This wiki contains important information pertaining to this project that should 
 
 ## Topics ##
 
-* [Credentials and everything OAUTH](https://github.com/andela/mrm_api/wiki/Credentials-and-all-things-OAUTH)
+* [Credentials and all things OAUTH](https://github.com/andela/mrm_api/wiki/Credentials-and-all-things-OAUTH)
 * Office Structure
 * Soft Deleting Mechanism
 * Unbooking rooms with recurring meetings
