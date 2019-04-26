@@ -1,0 +1,1 @@
+Authentication is a core part of our integration with the Google Calendar API. This page contains information that should help you understand how authentication is currently implemented on this project.
