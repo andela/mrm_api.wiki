@@ -42,4 +42,4 @@ credentials = tools.run_flow(flow, store)
 
 6. It the last operation was successful, pat yourself on the back because you just created a credentials.json file that is associated with your Google account.
 
-Now that your API Key and `credentials.json` file are aligned, you should be able to make calls to the Google Calendar API
+Now that your API Key and `credentials.json` file are aligned, you should be able to make calls to the Google Calendar API. The credentials file contains the OAUTH token and other parameters relating to your account. Remember the token refreshes itself so no need to worry about expiry ;)
