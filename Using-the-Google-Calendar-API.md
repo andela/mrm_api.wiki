@@ -1,0 +1,1 @@
+Before using the calendar API,
