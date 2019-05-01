@@ -3,7 +3,7 @@ This wiki contains important information pertaining to this project that should 
 ## Topics ##
 
 * [Credentials and all things OAUTH](https://github.com/andela/mrm_api/wiki/Credentials-and-all-things-OAUTH)
-* Using the Google Calendar API
+* [Using the Google Calendar API](https://github.com/andela/mrm_api/wiki/Using-the-Google-Calendar-API)
 * Office Structure
 * Soft Deleting Mechanism
 * Unbooking rooms with recurring meetings
