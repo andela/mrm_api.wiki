@@ -1,1 +1,1 @@
-Before using the calendar API,
+Converge intergrates with the user calendar, specifically, the Google Calendar. This raises the need for authentication of the application to access data to the user account as explained in [page 1](
