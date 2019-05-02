@@ -21,7 +21,9 @@ Converge integrates with the users' calendar, specifically, the Google Calendar.
         credentials = Credentials()
         service = credentials.set_api_credentials()
         events = service.events().list(calendarId=calendarId).execute()
-    return events
+        return events
     ```
 
 These two functionalities enables achieving the analytics feature, which forms an integral part of Converge as a product.
+
+For in depth detail regarding the Calendar API, go to this [presentation](https://docs.google.com/presentation/d/1RTZRpc7Nl1HjGIYvLFRXK4_2-W0c8YPZO6yBp0JsYtE/edit#slide=id.g50946b829d_0_93).
