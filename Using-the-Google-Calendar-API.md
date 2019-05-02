@@ -1,5 +1,5 @@
 # Using the Google Calendar API
-Converge integrates with the users' calendar, specifically, the Google Calendar. This raises the need for authentication of the application to access data to the user account as explained in the [credentials page](https://github.com/andela/mrm_api/wiki/Credentials-and-all-things-OAUTH).
+Converge integrates with the users' calendar, specifically, the Google Calendar. This raises the need for authorising the application to access data to the user account as explained in the [credentials page](https://github.com/andela/mrm_api/wiki/Credentials-and-all-things-OAUTH).
  The calendar API is used by Converge to achieve various things some of which include:
 * ### Querying all the calendars of the user.
    The mrm_api queries all the calendars of the user using the Calendar Api [`calendarList().List()`](https://developers.google.com/calendar/v3/reference/calendarList/list) method. The result might then be [filtered](https://github.com/andela/mrm_api/blob/15038a449e870c5d7a44e02ccc7c871addcd1001/api/room/schema_query.py#L288) to obtain only those that belong to Andela organisation as shown from one of the code snippets from the codebase. [helpers/credentials.py](https://github.com/andela/mrm_api/blob/15038a449e870c5d7a44e02ccc7c871addcd1001/helpers/calendar/credentials.py#L58)
