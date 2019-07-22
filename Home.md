@@ -5,6 +5,7 @@ This wiki contains important information pertaining to this project that should 
 * [Credentials and all things OAUTH](https://github.com/andela/mrm_api/wiki/Credentials-and-all-things-OAUTH)
 * [Using the Google Calendar API](https://github.com/andela/mrm_api/wiki/Using-the-Google-Calendar-API)
 * [Celery](https://github.com/andela/mrm_api/wiki/Celery)
+* [SQLAlchemy](https://github.com/andela/mrm_api/wiki/SQLAlchemy)
 * Office Structure
 * Soft Deleting Mechanism
 * Unbooking rooms with recurring meetings
