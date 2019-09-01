@@ -6,7 +6,7 @@ This wiki contains important information pertaining to this project that should 
 * [Using the Google Calendar API](https://github.com/andela/mrm_api/wiki/Using-the-Google-Calendar-API)
 * [Celery](https://github.com/andela/mrm_api/wiki/Celery)
 * [SQLAlchemy](https://github.com/andela/mrm_api/wiki/SQLAlchemy)
-* [Push Notification]
+* [Push Notification](https://github.com/andela/mrm_api/wiki/Push-Notifications)
 * Office Structure
 * Soft Deleting Mechanism
 * Unbooking rooms with recurring meetings
