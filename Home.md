@@ -8,5 +8,5 @@ This wiki contains important information pertaining to this project that should 
 * [SQLAlchemy](https://github.com/andela/mrm_api/wiki/SQLAlchemy)
 * [Push Notifications](https://github.com/andela/mrm_api/wiki/Push-Notifications)
 * Office Structure
-* Soft Deleting Mechanism
+* [Soft Deleting Mechanism]()
 * Unbooking rooms with recurring meetings
