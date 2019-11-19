@@ -28,12 +28,19 @@ Next, we have to generate the `credentials.json` file. This file is an integral 
 4. Open a python interactive shell and run the following commands
 ```
 import os
+import argparse
 from oauth2client import file, client, tools
 from oauth2client.client import OAuth2WebServerFlow
 
 store = file.Storage('credentials.json')
 flow = OAuth2WebServerFlow(os.getenv('OOATH2_CLIENT_ID'),os.getenv('OOATH2_CLIENT_SECRET'),'https://www.googleapis.com/auth/calendar')
 flow.redirect_uri = 'https://converge-staging-push.andela.com' # You can replace the redirect_uri as you see fit
+
+parser = argparse.ArgumentParser(add_help=False)
+parser.add_argument('--logging_level', default='ERROR')
+parser.add_argument('--noauth_local_webserver', action='store_true',
+                default=True, help='Do not run a local web server.')
+args = parser.parse_args([])
 
 credentials = tools.run_flow(flow, store)
 ```
