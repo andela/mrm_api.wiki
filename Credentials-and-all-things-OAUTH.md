@@ -42,7 +42,7 @@ parser.add_argument('--noauth_local_webserver', action='store_true',
                 default=True, help='Do not run a local web server.')
 args = parser.parse_args([])
 
-credentials = tools.run_flow(flow, store)
+credentials = tools.run_flow(flow, store, arg)
 ```
 
 5. Upon execution of the last line, you will be asked to provide a verification code before the file can be created. You will also be provided with a URL to where you should be able to get the verification code. (PS: If you get a `redirect_uri_mismatch` error, that's probably because the URI you provided does not match in the URL. Also, remember that you must be the owner of this domain you provided)
