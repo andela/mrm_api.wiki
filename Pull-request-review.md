@@ -1,0 +1,3 @@
+At Converge a good Pull Request(PR) is what we strive for. This helps the team to keep producing the best work possible. The attached document will help you to understand what a good PR review is, how to do it and what you need to avoid when you are reviewing your peers' work. 
+
+To read more, click to this [Presentation](https://docs.google.com/presentation/d/1lBlpwkU_2-7UJqxi6mMNWDj2ejMGx6rx2Tlr2X6hqsg/edit#slide=id.p)
