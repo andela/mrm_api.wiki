@@ -10,3 +10,4 @@ This wiki contains important information pertaining to this project that should 
 * Office Structure
 * [Soft Deleting Mechanism](https://github.com/andela/mrm_api/wiki/Soft-Deleting-Mechanism)
 * Unbooking rooms with recurring meetings
+* [Pull request review](https://github.com/andela/mrm_api/wiki/Pull-request-review)
